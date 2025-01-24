@@ -12,3 +12,14 @@ Flashage carte Wemod D1 mini ESP8266 :
   
   ![image](https://github.com/user-attachments/assets/853882f3-119c-4b84-9899-e9e80566e440)
   
+***
+
+Debug :  
+- PuTTY :  
+  https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html
+
+  
+![image](https://github.com/user-attachments/assets/9bfbcae5-c453-43e3-a91e-a5bd640b36f8)
+![image](https://github.com/user-attachments/assets/dc679018-c844-49ea-85d0-4918ca6f9ddf)
+  
+![image](https://github.com/user-attachments/assets/5eb3cb07-3044-4897-bb2a-8bce23c010eb)
